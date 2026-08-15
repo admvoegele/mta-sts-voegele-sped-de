@@ -1,4 +1,5 @@
 version: STSv1
 mode: testing
 mx: voegelesped-de01i.mail.protection.outlook.com
+mx: voegelesped-de01i.u-v1.mx.microsoft
 max_age: 86400
